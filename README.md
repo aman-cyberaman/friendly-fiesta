@@ -1,0 +1,1 @@
+Friendly fiesta is a colorful arcade car racer for kids and adults. It has 3 tracks, rival racers, boosts, coins and unlockable cars, plus Easy, Normal and Hard modes. It works with touch, mouse or keyboard on any screen shape, and all art and sound are original.
